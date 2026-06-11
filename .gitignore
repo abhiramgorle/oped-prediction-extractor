@@ -1,0 +1,42 @@
+# Model weights (large binaries — hosted on HF Hub instead)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Raw training data (not for public repo)
+BERT_Master_Training_Data.csv
+
+# Secrets
+deploy/.env
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+tmp/
+*.tmp
