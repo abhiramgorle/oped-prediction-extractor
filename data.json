@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "NYT NYT Opinion Prediction Leaderboard",
-    "generated_at": "2026-07-16 15:32",
+    "title": "NYT NYT Opinion Predictions",
+    "generated_at": "2026-07-21 11:42",
     "source_file": "results_nyt_with_leaderboard.xlsx",
     "total_predictions": 3629,
     "total_articles": 578,
